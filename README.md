@@ -55,7 +55,7 @@ The 8 pins trailing from the membrane ribbon cable represent the 4 Rows and 4 Co
 ## System Hardware Preview
 Below is the system layout and terminal logging execution snapshot captured during live testing:
 
-<img width="720" height="1600" alt="WhatsApp Image 2026-07-02 at 12 31 18 PM" src="https://github.com/user-attachments/assets/adbb1f02-bc71-4213-b1d7-8611662170ba" />
+<img width="1200" height="1600" alt="WhatsApp Image 2026-07-02 at 1 16 18 PM (1)" src="https://github.com/user-attachments/assets/0aec88fd-6707-4a4d-9540-047b0c3242e7" />
 
 ---
 
